@@ -36,7 +36,7 @@
 > [!TIP]
 > **TL;DR:** install it, click `capture empty room`, step out of frame for 3 seconds, sit back down — then snap your fingers to disappear. Snap again to come back.
 >
-> **🌐 Showcase site:** [jojin1709.github.io/VanishCam](https://jojin1709.github.io/VanishCam/)
+
 
 ---
 
