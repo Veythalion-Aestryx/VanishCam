@@ -28,7 +28,6 @@
 
 <br/>
 
-**Developed by [JOJIN JOHN](https://github.com/jojin1709)**
 
 </div>
 
@@ -45,8 +44,6 @@
 
 <div align="center">
 
-**[▶ Watch the live demo](https://jojin1709.github.io/VanishCam/#demo)** — snap to vanish, snap again to return.
-
 <br/><br/>
 
 <img src="assets/demo.jpg" alt="VanishCam in Google Meet: before, both on camera — after, one has vanished into particles" width="900">
@@ -54,7 +51,7 @@
 <sub>Before → <b>snap!</b> → after. Both on camera → one has vanished, the room stays.</sub>
 </div>
 
-The full video plays on the [showcase site](https://jojin1709.github.io/VanishCam/#demo) and is also attached to the [release](https://github.com/jojin1709/VanishCam/releases) as `hero.mp4`.
+
 
 ---
 
@@ -284,23 +281,3 @@ modification of it, as your own.
 
 ---
 
-## Support
-
-If it saves you time, ⭐ **star the repo** — it helps others discover the project.
-
-<div align="center">
-
-### ❤️ Sponsor jojin1709
-
-<a href="https://github.com/sponsors/jojin1709"><img src="https://img.shields.io/badge/GitHub_Sponsors-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor on GitHub" height="32"></a>&nbsp;
-<a href="https://github.com/sponsors/jojin1709"><img src="https://img.shields.io/badge/Become_a_Sponsor-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Become a Sponsor"></a>
-
-<br/>
-
-<a href="https://github.com/jojin1709/VanishCam/stargazers"><img src="https://img.shields.io/badge/⭐_Star-7B61FF?style=for-the-badge&logo=github&logoColor=white" alt="Star on GitHub"></a>
-
-**Developed by JOJIN JOHN**
-
-</div>
-
-> **Only use this on your own camera feed and in meetings you're part of.**
